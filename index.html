@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BLACKSKY.AI</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ========================= -->
+  <!-- CYBER DRAGON INTRO -->
+  <!-- ========================= -->
+
+  <div id="intro">
+
+    <canvas id="dragonCanvas"></canvas>
+
+    <div class="intro-content">
+      <h1 class="glow title">BLACKSKY.AI</h1>
+      <p class="subtitle">CYBER AI SYSTEM INITIALIZING...</p>
+
+      <div class="loading-bar">
+        <div class="loading-fill"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ========================= -->
+  <!-- LOGIN PAGE -->
+  <!-- ========================= -->
+
+  <div id="loginPage" class="hidden">
+
+    <div class="login-box">
+
+      <h1 class="glow">BLACKSKY.AI</h1>
+
+      <input 
+        type="text" 
+        id="username" 
+        placeholder="Enter Username"
+      >
+
+      <input 
+        type="password" 
+        id="password" 
+        placeholder="Enter Password"
+      >
+
+      <button onclick="login()">
+        LOGIN
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- ========================= -->
+  <!-- MAIN DASHBOARD -->
+  <!-- ========================= -->
+
+  <div id="dashboard" class="hidden">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+      <h2 class="glow logo">
+        BLACKSKY.AI
+      </h2>
+
+      <button onclick="showSection('chatSection')">
+        AI CHAT
+      </button>
+
+      <button onclick="showSection('pptSection')">
+        PPT GENERATOR
+      </button>
+
+    </div>
+
+    <!-- Main Content -->
+
+    <div class="main-content">
+
+      <!-- ========================= -->
+      <!-- CHAT SECTION -->
+      <!-- ========================= -->
+
+      <div id="chatSection">
+
+        <h2 class="glow">
+          BLACKSKY AI ASSISTANT
+        </h2>
+
+        <div class="chat-box" id="chatBox">
+
+          <div class="ai-message">
+            Hello! I am BLACKSKY.AI 🚀
+          </div>
+
+        </div>
+
+        <div class="chat-input">
+
+          <input
+            type="text"
+            id="userInput"
+            placeholder="Ask BLACKSKY AI anything..."
+          >
+
+          <button onclick="startVoice()">
+            🎤
+          </button>
+
+          <button onclick="sendMessage()">
+            SEND
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- ========================= -->
+      <!-- PPT GENERATOR -->
+      <!-- ========================= -->
+
+      <div id="pptSection" class="hidden">
+
+        <h2 class="glow">
+          AI PRESENTATION BUILDER
+        </h2>
+
+        <div class="ppt-controls">
+
+          <input
+            type="text"
+            id="topic"
+            placeholder="Enter Presentation Topic"
+          >
+
+          <select id="slides">
+
+            <option value="5">5 Slides</option>
+            <option value="10">10 Slides</option>
+            <option value="15">15 Slides</option>
+            <option value="20">20 Slides</option>
+
+          </select>
+
+          <button onclick="generatePPT()">
+            GENERATE PPT
+          </button>
+
+        </div>
+
+        <!-- Preview -->
+
+        <div id="pptPreview">
+
+          <div class="slide-preview">
+            <h3>Slide Preview</h3>
+            <p>Your AI generated slides will appear here.</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ========================= -->
+  <!-- SOUND EFFECT -->
+  <!-- ========================= -->
+
+  <audio id="sendSound">
+    <source 
+      src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3" 
+      type="audio/mp3"
+    >
+  </audio>
+
+  <!-- ========================= -->
+  <!-- SCRIPT -->
+  <!-- ========================= -->
+
+  <script src="script.js"></script>
+
+</body>
+</html>
